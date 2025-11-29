@@ -1,4 +1,6 @@
-FILEPATH = "files/subfiles/todos.txt"
+### backend of todo program which is the codebase which dfoes the processing part of the frontend and sends data to frontbase
+FILEPATH = "files/subfiles/todos.txt" ### a variable written in caps implies its a constant that will remain constant
+# throughout the program
 
 def get_todos(filepath=FILEPATH): ##default parameter
     #docstrings

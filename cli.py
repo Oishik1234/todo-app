@@ -1,3 +1,4 @@
+### frontend of the todo program which creates the codebase for the command line and graphical user interface
 ##from bonus5alt3_functions import get_todos, write_todos #will only work when they are in the same directories
 from files.subfiles import bonus5alt3_functions
 
